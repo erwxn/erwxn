@@ -56,8 +56,8 @@ rayane@ensate:~$ ./status --now
 ## 📊 Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=erwxn&show_icons=true&hide_border=true&theme=github_dark&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erwxn&layout=compact&hide_border=true&theme=github_dark" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=erwxn&show_icons=true&hide_border=true&theme=github_dark&count_private=true&hide_rank=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erwxn&layout=compact&hide_border=true&theme=github_dark&hide=html,css,dockerfile" />
 </p>
 
 ---
