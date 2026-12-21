@@ -53,12 +53,21 @@ rayane@ensate:~$ ./status --now
 | Project | What it does |
 |---|---|
 | 🔥 **[project-prometheus](https://github.com/erwxn/project-prometheus)** | AI-powered geospatial platform that merges decades of MODIS + VIIRS satellite fire data into one 3D view of the global diurnal fire cycle (NASA Space Apps). |
+
 ## 📊 Stats
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=erwxn&show_icons=true&hide_border=true&theme=github_dark&count_private=true&hide_rank=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erwxn&layout=compact&hide_border=true&theme=github_dark&hide=html,css,dockerfile" />
 </p>
+
+## 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/erwxn/erwxn/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/erwxn/erwxn/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/erwxn/erwxn/output/github-snake-dark.svg" />
+</picture>
 
 ---
 
